@@ -151,4 +151,5 @@ a.out.*
 # AGENTS
 
 AGENTS.local.md
+/.agents/
 .pi/SYSTEM.md
